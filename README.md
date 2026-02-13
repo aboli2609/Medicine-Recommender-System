@@ -1,1 +1,1 @@
-# Medicine-Recommender-System
+# Medicine Recommendation System Using Python
